@@ -412,8 +412,8 @@ const clearStrokes = () => {
 
 <template>
   <div class="flex flex-col h-full bg-slate-50 dark:bg-slate-900">
-<div class="bg-white dark:bg-slate-800 px-8 py-5 shadow-sm border-b border-slate-200 dark:border-slate-700 flex flex-wrap gap-8 items-center justify-between z-10">
-<div class="flex gap-4">
+    <div class="bg-white dark:bg-slate-800 px-2 py-2 shadow-sm border-b border-slate-200 dark:border-slate-700 flex flex-wrap gap-2 items-center justify-between z-10">
+      <div class="flex gap-4">
         <button 
           @click="mode = 'move'"
           :class="['p-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700 flex items-center gap-3 transition-colors', mode === 'move' ? 'bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-400' : 'text-slate-600 dark:text-slate-300']"
@@ -432,7 +432,7 @@ const clearStrokes = () => {
         </button>
       </div>
 
-<div v-if="mode === 'draw'" class="flex gap-5 items-center border-x px-8 border-slate-200 dark:border-slate-600 overflow-x-auto">
+      <div v-if="mode === 'draw'" class="flex gap-2 items-center border-x px-2 border-slate-200 dark:border-slate-600 overflow-x-auto">
         <div class="flex gap-3">
           <button
             v-for="c in DRAWING_COLORS"
@@ -457,8 +457,8 @@ const clearStrokes = () => {
         </button>
       </div>
 
-<div class="flex gap-8 items-center ml-auto">
-<div class="hidden md:flex bg-slate-100 dark:bg-slate-700 rounded-xl p-1.5">
+      <div class="flex gap-6 items-center ml-auto">
+        <div class="hidden md:flex bg-slate-100 dark:bg-slate-700 rounded-xl p-1.5">
           <button
             @click="orientation = 'portrait'"
             :class="['p-2 rounded-lg transition-all', orientation === 'portrait' ? 'bg-white dark:bg-slate-600 shadow text-slate-900 dark:text-white' : 'text-slate-400 hover:text-slate-600 dark:hover:text-slate-300']"
@@ -509,8 +509,8 @@ const clearStrokes = () => {
       </div>
     </div>
 
-<div class="flex-1 overflow-auto bg-slate-200 dark:bg-slate-800 flex items-center justify-center p-10 relative">
-      <div class="absolute top-8 left-8 md:hidden z-40 bg-white/80 dark:bg-slate-700/80 backdrop-blur rounded-xl shadow p-2.5 flex gap-2">
+    <div class="flex-1 overflow-auto bg-slate-200 dark:bg-slate-800 flex items-center justify-center p-2 relative">
+      <div class="absolute top-2 left-2 md:hidden z-40 bg-white/80 dark:bg-slate-700/80 backdrop-blur rounded-xl shadow p-2.5 flex gap-2">
         <button
           @click="orientation = 'portrait'"
           :class="['p-1.5 rounded-md transition-all', orientation === 'portrait' ? 'bg-white dark:bg-slate-600 shadow text-slate-900 dark:text-white' : 'text-slate-400']"
@@ -533,11 +533,11 @@ const clearStrokes = () => {
           orientation === 'portrait' ? 'w-full max-w-lg aspect-[0.7]' : 'w-full max-w-4xl aspect-[1.43]'
         ]"
       >
-<div class="absolute inset-0 pointer-events-none">
+        <div class="absolute inset-0 pointer-events-none">
           <Fields :sport="sport" :orientation="orientation" />
         </div>
 
-<canvas
+        <canvas
           ref="canvasRef"
           :class="['absolute inset-0 z-20 touch-none', mode === 'draw' ? 'cursor-crosshair' : 'pointer-events-none']"
           @pointerdown="handlePointerDown"
@@ -546,7 +546,7 @@ const clearStrokes = () => {
           @pointerleave="handlePointerUp"
         />
 
-<div class="absolute inset-0 z-30 pointer-events-none">
+        <div class="absolute inset-0 z-30 pointer-events-none">
           <DraggablePlayer
             v-for="player in players"
             :key="player.id"
