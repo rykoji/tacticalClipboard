@@ -23,7 +23,8 @@ const translations = {
     ball: 'Bola',
     remove: 'Remover',
     movePlayers: 'Mover Jogadores',
-    drawTactics: 'Desenhar Tática'
+    drawTactics: 'Desenhar Tática',
+    clearTeam: 'Limpar Time'
   },
   en: {
     appTitle: 'Tactical Clipboard',
@@ -45,7 +46,8 @@ const translations = {
     ball: 'Ball',
     remove: 'Remove',
     movePlayers: 'Move Players',
-    drawTactics: 'Draw Tactics'
+    drawTactics: 'Draw Tactics',
+    clearTeam: 'Clear Team'
   },
   es: {
     appTitle: 'Pizarra Táctica',
@@ -67,7 +69,8 @@ const translations = {
     ball: 'Balón',
     remove: 'Eliminar',
     movePlayers: 'Mover Jugadores',
-    drawTactics: 'Dibujar Táctica'
+    drawTactics: 'Dibujar Táctica',
+    clearTeam: 'Limpiar Equipo'
   }
 }
 
