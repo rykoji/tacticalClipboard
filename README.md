@@ -1,38 +1,63 @@
-# tacticalCliboard
+# Tactical Clipboard
 
-This template should help get you started developing with Vue 3 in Vite.
+Uma aplicação de prancheta tática para planejamento de estratégias esportivas, construída com Vue 3 e Vite.
 
-## Recommended IDE Setup
+## 🚀 Tecnologias
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- [Vue 3](https://vuejs.org/) - Framework JavaScript progressivo
+- [Vite](https://vitejs.dev/) - Build tool de próxima geração
 
-## Recommended Browser Setup
+## 📋 Pré-requisitos
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Node.js 18+
+- npm ou yarn
 
-## Customize configuration
+## 🔧 Instalação
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+```bash
+# Clone o repositório
+git clone https://github.com/SEU_USUARIO/tacticalClipboard.git
 
-## Project Setup
+# Acesse a pasta do projeto
+cd tacticalClipboard/tacticalCliboard
 
-```sh
+# Instale as dependências
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+## 💻 Uso
 
-```sh
+```bash
+# Desenvolvimento com hot-reload
 npm run dev
-```
 
-### Compile and Minify for Production
-
-```sh
+# Build para produção
 npm run build
+
+# Preview do build
+npm run preview
 ```
+
+## 🛠️ Configuração do IDE
+
+Recomendamos [VS Code](https://code.visualstudio.com/) com a extensão [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar).
+
+### Extensões de navegador (opcional)
+
+- [Vue.js devtools para Chrome](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+- [Vue.js devtools para Firefox](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── assets/       # Estilos e recursos estáticos
+├── components/   # Componentes Vue
+├── composables/  # Composables (lógica reutilizável)
+├── App.vue       # Componente raiz
+└── main.js       # Ponto de entrada
+```
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
